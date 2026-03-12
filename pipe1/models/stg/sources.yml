@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: inspections
+    schema: public
+    tables:
+      - name: raw_restaurant_inspections
+        description: "raw restuarant inspections data"

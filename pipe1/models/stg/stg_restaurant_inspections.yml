@@ -1,0 +1,14 @@
+version: 2
+
+models: 
+    - name: stg_restaurant_inspections
+      description: "stg table for restaurant inspeciton data"
+      columns: 
+        - name: restaurant_id
+          description: "ID of restaurant, identical IDs for different inspection dates"
+          data_tests:
+            - not_null
+        - name: inspection_date
+          description: "date of inspection"
+          data_tests:
+            - not_null

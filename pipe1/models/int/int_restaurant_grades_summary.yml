@@ -1,0 +1,10 @@
+version: 2
+
+models:
+    - name: int_restaurant_grades_summary
+      description: "Summary table for restaurant inspection/grades"
+      columns:
+        - name: restaurant_id
+          data_tests:
+            - not_null
+      
