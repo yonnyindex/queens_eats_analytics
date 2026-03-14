@@ -1,0 +1,20 @@
+version: 2
+
+models:
+    - name: dim_restaurants
+      description: "Dimension Table for unique restaurants in Queens"
+      columns:
+        - name: restaurant_id
+          data_tests:
+            - not_null
+            - unique
+        - name: restaurant_name
+          data_tests:
+            - not_null
+        - name: borough
+          data_tests:
+            - not_null
+        - name: cuisine
+          data_tests:
+            - not_null
+      
