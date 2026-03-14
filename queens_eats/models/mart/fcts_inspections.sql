@@ -15,7 +15,7 @@ WITH facts AS (
         most_recent_grade,
         most_recent_grade_date,
         total_violations,
-        violation_codes,
+        violations_codes,
         violation_descriptions,
         CASE 
             WHEN most_recent_grade = 'A' THEN 'Excellent'
