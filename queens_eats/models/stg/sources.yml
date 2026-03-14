@@ -3,6 +3,10 @@ version: 2
 sources:
   - name: inspections
     schema: public
+    freshness:
+      warn_after: {count: 7, period: day}
+      error_after: {count: 60, period: day}
+    loaded_at_field: load_date
     tables:
       - name: raw_restaurant_inspections
         description: "raw restuarant inspections data"
