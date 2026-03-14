@@ -1,7 +1,8 @@
 -- Model: int_restaurant_inspections
 -- Description: Aggregates inspection violations to one row per restaurant
 --              showing only the most recent inspection with grade and violation summary
--- Grain: One row per restaurant_id (most recent inspection only)
+-- Grain: Reflects most recent graded inspection per restaurant. One row per restaurant_id 
+--      (most recent inspection only and graded, excluding (N) and (NULL) grades)
 -- Source: stg_restaurant_inspections
 
 {{ config(
@@ -24,6 +25,7 @@ WITH agg AS (
         STRING_AGG(violation_code, ', ')                                        AS violations_codes,
         STRING_AGG(violation_description, ', ')                                 AS violation_descriptions
     FROM {{ ref("stg_restaurant_inspections")}}
+    WHERE grade IS NOT NULL AND grade != 'N'-- removing rows where restaurant_id has no grade, meaning ungraded
     GROUP BY
         restaurant_id,
         restaurant_name,

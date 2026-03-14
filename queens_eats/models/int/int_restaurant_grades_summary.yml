@@ -7,4 +7,5 @@ models:
         - name: restaurant_id
           data_tests:
             - not_null
+            - unique
       
