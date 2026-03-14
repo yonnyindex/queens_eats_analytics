@@ -1,4 +1,5 @@
 import requests
+import datetime
 import pandas as pd
 from sqlalchemy import create_engine
 from dotenv import load_dotenv
@@ -68,6 +69,9 @@ except Exception as e:
 print(f"Total records pulled: {len(all_records)}")
 
 df = pd.DataFrame(all_records)
+
+#adding load date
+df['loaded_at']  = datetime.datetime.utcnow()
 
 print(df.head())
 
