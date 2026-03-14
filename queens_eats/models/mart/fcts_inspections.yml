@@ -1,0 +1,28 @@
+version: 2
+
+models:
+    - name: fcts_inspections
+      description: "Fact table for restaurants and their most recent inspection details"
+      columns:
+        - name: restaurant_id
+          data_tests:
+            - not_null
+            - unique
+        - name: most_recent_inspection_date
+          data_tests:
+            - not_null
+        - name: most_recent_inspection_type
+          data_tests:
+            - not_null
+        - name: total_violations
+          data_tests:
+            - not_null
+        - name: grade_category
+          data_tests:
+            - not_null
+        - name: days_since_last_inspection
+          data_tests:
+            - not_null
+        - name: is_grade_pending
+          data_tests:
+            - not_null
