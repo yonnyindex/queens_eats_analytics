@@ -5,29 +5,37 @@ models:
       description: "Fact table for restaurants and their most recent inspection details"
       columns:
         - name: restaurant_id
+          description: "Restaurant ID/Cammis"
           data_tests:
             - not_null
             - unique
         - name: most_recent_grade
+          description: "Most recent grade given"
           data_tests:
             - not_null
             - accepted_values:
                 values: ['A','B','C','Z','P']
         - name: most_recent_inspection_date
+          description: "Most recent inspection test date"
           data_tests:
             - not_null
         - name: most_recent_inspection_type
+          description: "Inspection type of most recent inspection test"
           data_tests:
             - not_null
         - name: total_violations
+          description: "Number of total violations"
           data_tests:
             - not_null
         - name: grade_category
+          description: "Grade Category - Excellent, Good, Passed"
           data_tests:
             - not_null
         - name: days_since_last_inspection
+          description: "Days since last inspection date from last run"
           data_tests:
             - not_null
         - name: is_grade_pending
+          description: "Flag if current grade is pending"
           data_tests:
             - not_null
