@@ -5,16 +5,20 @@ models:
       description: "Dimension Table for unique restaurants in Queens"
       columns:
         - name: restaurant_id
+          description: "Restaurant ID/Cammis"
           data_tests:
             - not_null
             - unique
         - name: restaurant_name
+          description: Name of restaurant establishment
           data_tests:
             - not_null
         - name: borough
+          description: "Borough - Queens"
           data_tests:
             - not_null
         - name: cuisine
+          description: "Type of cuisine"
           data_tests:
             - not_null
       
