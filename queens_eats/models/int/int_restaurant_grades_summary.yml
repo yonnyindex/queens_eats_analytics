@@ -21,6 +21,8 @@ models:
           description: "Inspection type of most recent inspection test"
         - name: most_recent_grade
           description: "Most recent grade given"
+        - name: most_recent_grade_date
+          description: "Most recent date of grade given"
         - name: total_violations
           description: "Number of total violations"
         - name: violations_codes
