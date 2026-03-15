@@ -12,6 +12,8 @@ models:
           description: "date of inspection"
           data_tests:
             - not_null
+        - name: inspection_type
+          description: "Description of inspection"
         - name: restaurant_name
           description: "Name of restaurant establishment"
         - name: borough
