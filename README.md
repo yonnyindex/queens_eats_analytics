@@ -151,12 +151,6 @@ dbt docs serve
 
 ---
 
-## Lineage Graph
-
-*Add dbt docs lineage graph screenshot here*
-
----
-
 ## Notes
 
 - Grades `N` (Not Yet Graded) and `NULL` are excluded from the mart layer — analysis focuses on restaurants with formal letter grades (A, B, C) or pending grades (Z, P)
