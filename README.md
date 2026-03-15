@@ -156,3 +156,9 @@ dbt docs serve
 - Grades `N` (Not Yet Graded) and `NULL` are excluded from the mart layer — analysis focuses on restaurants with formal letter grades (A, B, C) or pending grades (Z, P)
 - `loaded_at` timestamp added at ingestion to support source freshness monitoring
 - Re-running `ingest.py` will replace the raw table — for incremental loading, `if_exists="append"` with deduplication logic would be used in a production setting
+
+
+## Future Improvements
+- Add surrogate key using dbt_utils.generate_surrogate_key
+- Introduce custom macros for text standardization
+- Incremental loading strategy for raw table
