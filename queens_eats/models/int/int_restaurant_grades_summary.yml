@@ -5,6 +5,7 @@ models:
       description: "Summary table for restaurant inspection/grades"
       columns:
         - name: restaurant_id
+          description: "Restaurant ID/Cammis"
           data_tests:
             - not_null
             - unique
