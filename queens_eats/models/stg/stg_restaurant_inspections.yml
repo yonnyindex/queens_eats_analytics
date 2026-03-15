@@ -12,3 +12,18 @@ models:
           description: "date of inspection"
           data_tests:
             - not_null
+        - name: restaurant_name
+          description: "Name of restaurant establishment"
+        - name: borough
+          description: "Borough - Queens"
+        - name: cuisine
+          description: "Type of cuisine"
+        - name: grade
+          description: "Grade given from inspection"
+        - name: grade_date
+          description: "Date grade was given"
+        - name: violation_code
+          description: "Code of Violation"
+        - name: violation_description
+          description: "Description of the violation"
+        
