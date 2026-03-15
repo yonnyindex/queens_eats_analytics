@@ -15,12 +15,24 @@ models:
             - not_null
             - accepted_values:
                 values: ['A','B','C','Z','P']
+        - name: most_recent_grade_date
+          description: "Most recent date of grade given"
+          data_tests:
+            - not_null
         - name: most_recent_inspection_date
           description: "Most recent inspection test date"
           data_tests:
             - not_null
         - name: most_recent_inspection_type
           description: "Inspection type of most recent inspection test"
+          data_tests:
+            - not_null
+        - name: violations_codes
+          description: "All violation codes recieved"
+          data_test:
+            - not_null
+        - name: violation_descriptions
+          description: "Descriptions of all violation codes"
           data_tests:
             - not_null
         - name: total_violations
